@@ -1,0 +1,14 @@
+.footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: aquamarine;
+     
+}
+.caja1{
+    padding-left: 30%;
+    padding-right: 30%;
+}
+
+.p1{
+    font-size: 40px;
+}
